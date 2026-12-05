@@ -82,7 +82,7 @@ footnote:[Matthew 13:33]
 "`the Gospel preached in every creature.`"^
 footnote:[Colossians 1:23, Literal Translation
 // lint-disable invalid-characters
-"`εν παση τη  κτισει`"]
+"`ἐν πάσῃ τῇ κτίσει`"]
 
 [.numbered]
 III+++.+++ That God, in and by this Light and Seed, invites, calls, exhorts,
@@ -115,7 +115,7 @@ Now then, according to this doctrine: __First__:
 The mercy of God is excellently exhibited,
 in that none are necessarily shut out from salvation; and His justice is demonstrated,
 in that He condemns none but those to whom He truly made an offer of salvation,
-having affording them the means sufficient for it.
+having afforded them the means sufficient for it.
 
 __Secondly__: This doctrine, if well considered,
 will be found to be the foundation of true Christianity, salvation, and real assurance.
@@ -123,7 +123,7 @@ will be found to be the foundation of true Christianity, salvation, and real ass
 __Thirdly__:
 It agrees and fits with the whole tenor of the Gospel promises and threats,
 and with the nature of the ministry of Christ, according to which, the Gospel, salvation,
-repentance are commanded to be preached to every creature, without respect of nations,
+and repentance are commanded to be preached to every creature, without respect of nations,
 kindred, families, or tongues.
 
 __Fourthly__: It magnifies and commends the merits and death of Christ,
@@ -275,7 +275,7 @@ But by preaching this Light or Seed within,
 we do not at all intend either to equal ourselves to the Lord Jesus Christ,
 who was born of the virgin Mary,
 and in whom all the fullness of the Godhead dwelt bodily,
-nor to destroy the reality of His present existence.
+or to destroy the reality of His present existence.
 For, though we affirm that Christ dwells in us, His presence in us is in measure,
 through the mediation of His Seed.
 But in that holy Man, the Lord Jesus Christ, the eternal Word (which was with God,
@@ -372,7 +372,7 @@ as this is received and yielded to in the heart,
 Christ comes to be formed and brought forth.
 But we are far from ever having said that Christ is received by all men,
 and much less formed in all men; for that is a great attainment,
-for which the apostle travailed that it might be brought forth in the Galatians.
+for which the apostle travailed that Christ might be formed in the Galatians.
 Neither is Christ in all men by way of union, or indeed, to speak strictly,
 by way of dwelling or inhabiting; because this inhabiting implies a union,
 or the manner in which Christ resides in the saints.
@@ -396,12 +396,12 @@ and repent.
 Then, He who now lies slain and buried in them (so to speak), may come to be raised,
 and have dominion in their hearts over all.
 In this way also the apostle Paul preached to the Corinthians and Galatians
-concerning "`Christ crucified in them,`" (__en humin__ as the Greek has it.)^
+concerning "`Christ crucified in them,`" (__en humin__ as the Greek has it).^
 footnote:["`For I determined not to know anything in
 you except Jesus Christ and Him crucified.`"
 1 Corinthians 2:2; "`O foolish Galatians!
 Who has bewitched you that you should not obey the truth,
-before whose eyes Jesus Christ was clearly portrayed in you as crucified.`"
+before whose eyes Jesus Christ was clearly portrayed in you as crucified?`"
 Galatians 3:1]
 This Jesus Christ was that which the apostle desired to know in them,
 and make known unto them,
@@ -592,8 +592,8 @@ for as Augustine has said, "`He that made us without us, will not save us withou
 Thus, the first step is not by man`'s working,
 but by his __not__ working contrary to the Light and Grace of God.
 And during these seasons of every man`'s visitation, though man is wholly unable,
-of himself, to work with the grace,
-nor to move one step out of his natural condition until grace lays hold upon him,
+of himself, to work with the grace
+or to move one step out of his natural condition until grace lays hold upon him,
 yet it is possible for him to be passive and not resist it,
 or to be stubborn and resist it.
 So we say, the grace of God works in and upon man`'s nature, which,

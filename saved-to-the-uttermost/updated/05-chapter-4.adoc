@@ -2,7 +2,7 @@
 
 Having then clearly and evidently stated the issues
 and given our mind and judgment in these matters,
-so it will make our proof both the easier and the shorter.
+we can now prove our position more easily and briefly.
 
 === A Day or Time of Visitation
 
@@ -41,9 +41,9 @@ This the Lord also shows in giving a day of visitation to the old world:
 (for so it ought to be translated).^
 footnote:[Genesis 6:3,
 // lint-disable invalid-characters
-בָ אָ דָ ם --i.e. "`in man`"]
-This manifestly implies that His Spirit __did__ strive with man,
-and __does__ strive with him for a season,
+בָאָדָם --i.e. "`in man`"]
+This manifestly implies that His Spirit __did__ strive in man,
+and __does__ strive in him for a season,
 which season expires when God ceases to strive with them in order to save them.
 And it is during this day of visitation given to all
 men that God is said to "`wait to be gracious,`"^
@@ -176,7 +176,7 @@ footnote:[Mark 4:25]
 This may seem a riddle, yet it is easily solved according to this doctrine.
 He has not, because he has lost the season of using what he had,
 and so it is now to him as nothing.
-For Christ uses this expression (Matt. 25:26) upon the
+For Christ uses this expression (Matt. 25:28-29) upon the
 occasion of taking the one talent from the slothful servant,
 and giving it to him that was diligent--which
 talent was in no way insufficient of itself,
@@ -192,12 +192,12 @@ John 12:40). And the apostle Paul,
 after he had offered the Gospel of salvation to the Jews at Rome,
 makes mention of the same, saying,
 "`The Holy Spirit spoke rightly through Isaiah the prophet to our fathers,
-'`Go to this people and say: "`Hearing you will hear, and shall not understand;
+'`Go to this people and say: Hearing you will hear, and shall not understand;
 and seeing you will see, and not perceive; for the hearts of this people have grown dull.
 Their ears are hard of hearing, and their eyes they have closed,
 lest they should see with their eyes and hear with their ears,
 lest they should understand with their hearts and turn, so that I should heal them.`'`"^
-footnote:[Acts 28:24-27]
+footnote:[Acts 28:25-27]
 So it again appears that God desired them to see, but having closed their eyes,
 they are therefore justly hardened.
 
@@ -270,7 +270,7 @@ For, where it says "`every man,`" there is clearly no man excluded.
 And should they be so obstinate (as sometimes they are) as to
 say that this "`every man`" is only every one of the elect,
 then the following words,
-"`every man coming into the world,`" does invalidate their objection.
+"`every man coming into the world,`" invalidate their objection.
 Therefore,
 it is here plainly asserted that no man comes into the
 world whom Christ has not enlightened in some measure,
@@ -313,7 +313,7 @@ If it were not supernatural, it could not properly be called the Light of Jesus.
 And surely the Light which enlightens man cannot be any
 of the natural gifts or faculties of his soul,
 because it is said to "`shine in the darkness,`"^
-footnote:[2 Corinthians 4:6]
+footnote:[John 1:5]
 and cannot be comprehended by it.
 Now this "`darkness`" is no other than man`'s natural condition and state,
 in which natural state he can easily comprehend, and does comprehend,
@@ -411,9 +411,9 @@ and has made the measure of grace in some respect to languish.
 By these words, then, the world is accused as ungrateful and insensible,
 not knowing its Author, nor bringing forth the good fruit of their illumination.
 So it seems it may now be truly said of all,
-what was of old said by the prophet of the Jews "`I
+what was of old said by the prophet of the Jews, '`I
 expected it to have brought forth good grapes,
-but it brought forth wild grapes.`"
+but it brought forth wild grapes.`'`"
 ____
 
 From this it appears Cyril believed that a saving illumination is given unto all,
@@ -478,7 +478,7 @@ which the apostle expressly says is preached "`in every creature under
 heaven;`" even that very "`Gospel whereof Paul was made a minister.`"^
 footnote:[Colossians 1:23, Literal Translation
 // lint-disable invalid-characters
-"`εν παση τη  κτισει`" i.e. "`in every creature`"]
+"`ἐν πάσῃ τῇ κτίσει`" i.e. "`in every creature`"]
 For the Gospel is not a mere declaration of good things,
 but rather "`the power of God unto salvation, to all those that believe.`"^
 footnote:[Romans 1:16]
@@ -549,7 +549,7 @@ The prophet Micah, speaking of man in general, declares this: "`He has shown you
 O man, what is good.
 And what does the Lord require of you, but to do justly, to love mercy,
 and to walk humbly with your God?`"^
-footnote:[Amos 6:8]
+footnote:[Micah 6:8]
 Notice,
 he does not speak of God`'s requirement till he has first
 assured them that God has shown unto them what is good.
@@ -568,7 +568,7 @@ But the apostle Paul opens and illustrates this matter yet more in Romans 10,
 where he declares that the Word which he preached "`is not far off,
 but near in the heart and in the mouth;`" (now the Word
 which he preached and the Gospel which he preached,
-and of which he was a minster, is one and the same).
+and of which he was a minister, is one and the same).
 He then sets up the common objection of our adversaries in the 14th and 15th verses:
 "`How shall they believe in Him of whom they have not heard?
 And how shall they hear without a preacher?`"
@@ -900,7 +900,7 @@ Therefore, as the apostle says, "`Examine yourselves as to whether you are in th
 Test yourselves.
 Do you not know yourselves,
 that Jesus Christ is in you?--unless indeed you are disqualified.`"^
-footnote:[2 Corinthians 3:5]
+footnote:[2 Corinthians 13:5]
 
 === The Work of Grace in Those Who Have Not Heard
 
@@ -925,7 +925,7 @@ I shall now add another: namely, that excellent saying of the apostle Paul to Ti
 "`For the grace of God that brings salvation has appeared to all men, teaching us that,
 denying ungodliness and worldly lusts, we should live soberly, righteously,
 and godly in the present age.`"^
-footnote:[Titus 2:11]
+footnote:[Titus 2:11-12]
 Nothing could be more clear than this statement,
 for it comprehends both parts of the controversy.
 First, it plainly asserts this to be no natural principle or light, but rather,
@@ -1121,7 +1121,8 @@ From which I thus argue, from plain Scripture:
 
 [.syllogism]
 * The doers of the Law shall be justified.
-* But some of the Gentiles did the things contained in the Law, showing that the work of the Law was written in their hearts.footnote:[Romans 2:15]
+* But some of the Gentiles did the things contained in the Law, showing that the work of the Law was written in their hearts.^
+footnote:[Romans 2:15]
 * Therefore these were justified.
 
 Paul, through that whole chapter,
@@ -1256,11 +1257,11 @@ of whom it is written that He enlightens every man that comes into the world.`"
 === Conclusion
 
 Seeing then it is by this inward Gift, Grace, and Light,
-that both those who have the Gospel preached to
+that those who have the Gospel preached to
 them come to have Jesus brought forth in them,
 and to have the saving and sanctified use of all
 outward helps and advantages (i.e. Scriptures,
-teaching, etc.); and also, by this same Light, that God calls, invites,
+teaching, etc.); and also that by this same Light God calls, invites,
 and strives with all, in a day of visitation,
 desiring the salvation of even those to whom He
 has withheld the outward knowledge of the gospel;
@@ -1285,7 +1286,7 @@ Who shall declare it?
 What is that which shines in unto me, and smites my heart without hurt,
 at which I both tremble, and am inflamed?
 I tremble, in so far as I am unlike unto it;
-and I am inflamed in so far as I am made like unto it?
+and I am inflamed in so far as I am made like unto it.
 It is Wisdom, which shines in unto me and dispels my cloud, which had again covered me,
 after I was departed from that darkness and heap of my punishments.`"^
 footnote:[lib. 11, cap. 9]
