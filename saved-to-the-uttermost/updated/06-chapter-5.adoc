@@ -181,7 +181,7 @@ Now, by justification we do not understand merely the production of good works,
 even those works wrought by the Spirit of Christ;
 for these (as Protestants rightly affirm) are more an effect of justification,
 than the cause of it.
-Instead, we understanding this justification to be the formation of Christ in us,
+Instead, we understand this justification to be the formation of Christ in us,
 Christ born and brought forth in us, from which good works naturally proceed,
 even as fruit from a fruitful tree.
 It is this inward birth in us, bringing forth righteousness and holiness in us,
@@ -259,8 +259,8 @@ these following positions must now be proved:
 
 [.numbered]
 __First:__ that the obedience, sufferings,
-and death of Christ is that by which the soul obtains remission of sins,
-and is the procuring cause of that grace by whose
+and death of Christ are the means by which the soul obtains remission of sins,
+and are the procuring cause of that grace by whose
 inward workings Christ comes to be formed inwardly,
 and the soul made conformable to Him, and so made just and justified.
 And therefore,
@@ -353,7 +353,7 @@ and Paul exclaimed, "`You ran well.
 Who has hindered you from obeying the truth?`"^
 footnote:[Galatians 5:7]
 Were I to mention all the Scriptures that positively and evidently prove this,
-I might transcribe much of all the doctrinal part of the Bible.
+I might transcribe most of the doctrinal part of the Bible.
 For Christ said "`It is finished,`"^
 footnote:[John 19:30]
 and indeed did finish His work more than sixteen hundred years ago,
@@ -524,7 +524,7 @@ for it is nothing other than a composition of the verb __facio__, and the adject
 which is __justifico__, or __I make just__.
 Likewise, the word justified is from __justus__ and __fio__, meaning __I become just__.
 So it is with other verbs of this kind,
-like __santifico__ which is from __sanctus__ (holy) and __facio__, meaning __I make holy__.
+like __sanctifico__ which is from __sanctus__ (holy) and __facio__, meaning __I make holy__.
 In each case it is understood that the subject is really and truly
 endued with that virtue and quality from which the verb is derived.
 For as none are said to be sanctified who are not really holy;
@@ -550,7 +550,7 @@ the word may be taken in its own proper signification without any absurdity.
 For instance, in his epistles to the Romans and Galatians,
 Paul asserts that "`a man cannot be justified by the law of Moses,
 nor by the works of the law.`"^
-footnote:[Romans 3:28; Galatians 2:16-3:11]
+footnote:[Romans 3:28; Galatians 2:16, 3:11]
 There is no absurdity or danger in understanding
 it here according to its own proper meaning,
 namely, that a man cannot be made just by the law of Moses,
@@ -621,7 +621,7 @@ By His death, the sins of this world were expiated.
 By His rising from the dead, it pleased the same goodness of God to give the Holy Spirit,
 whereby both the Gospel is believed,
 and the righteousness which was lost by the fault of the first Adam, is restored.`"^
-footnote:[In Gen. cap. 15. ad verb. Cred dit Abraham Deo+++.+++, p. 161.]
+footnote:[In Gen. cap. 15. ad verb. Credidit Abraham Deo+++.+++, p. 161.]
 And afterwards he says, "`The apostle expresses both parts in these words,
 '`Who was given for our sins, and rose again for our justification.`'
 In His death is beheld the satisfaction for sin;
@@ -708,8 +708,8 @@ for this washing of regeneration is no doubt that inward power and virtue
 whereby the soul is cleansed and clothed with the righteousness of Christ,
 so as to be made fit to appear before God.
 
-This doctrine is also manifest from 2 Corinthians 13:
-5--"`Examine yourselves as to whether you are in the faith.
+This doctrine is also manifest from 2 Corinthians 13:5--"`Examine
+yourselves as to whether you are in the faith.
 Test yourselves.
 Do you not know yourselves,
 that Jesus Christ is in you?--unless indeed you are reprobates.`"
@@ -911,7 +911,7 @@ but in and by the power and Spirit of Christ in us,
 and therefore are pure and perfect according to their kind.
 Indeed, these may be called Christ`'s works,
 for He is the immediate author and worker of them.^
-footnote:[See Hebrews 13:20-21; Philippians 1:11-2:13]
+footnote:[See Hebrews 13:20-21; Philippians 1:11, 2:13]
 Such works we absolutely affirm to be necessary to justification,
 so that a man cannot be justified without them;
 for all faith without them is dead and useless, as says the apostle James.
@@ -963,7 +963,7 @@ for in due season we shall reap if we do not lose heart.`"^
 footnote:[Galatians 6:7-9]
 Does it not clearly appear by this how necessary these good works are--not
 the outward ceremonies and traditions of the Law,
-but the fruits of the Spirit mentioned a little before (4:22),
+but the fruits of the Spirit mentioned a little before (5:22),
 by which Spirit Paul desired them all to be led,
 and in which he would have them all walk.
 The former are "`works of righteousness that __we__ have done,`" wrought in our first,
@@ -986,7 +986,7 @@ and in the cursed will, which is not yet subdued.
 But in the second we are "`crucified with Christ,`"^
 footnote:[Galatians 2:20]
 having become "`dead with Him,`"^
-footnote:[Romans 6:3]
+footnote:[Romans 6:8]
 being partakers "`of the fellowship of His sufferings,`"
 and made "`conformable to His death.`"^
 footnote:[Philippians 3:10]
@@ -1048,7 +1048,7 @@ and an "`ornament of great price in the sight of God;`"^
 footnote:[1 Peter 3:4]
 which are said to "`prevail with Him,`" and to be "`acceptable to Him;`"^
 footnote:[See Romans 12:1-2, 14:18; Philippians 4:18; 1 Timothy 2:3,5:4;
-1 Peter 2:2,5:30.]
+1 Peter 2:5.]
 which filthy rags cannot be (as many well-known Protestants have acknowledged).
 
 As to the other part of this objection--that seeing
@@ -1093,7 +1093,7 @@ in the sense that the Scriptures plainly and positively assert it, we may not de
 For the same Greek word __axion__,
 which signifies "`merit,`" is found in those places where the
 translators express it "`worth,`" or "`worthy,`" (as in Matt. 3:8;
-1 Thess. 2:12; 2 Thess. 1:11-5)
+1 Thess. 2:12; 2 Thess. 1:5, 11).
 
 Those who are called the Fathers of the church
 frequently used the word "`merit`" in this way,
