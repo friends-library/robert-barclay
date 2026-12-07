@@ -187,7 +187,7 @@ should stretch himself beyond what he had or were used to,
 to the manifest prejudice of his family and children,
 no doubt it would be unlawful to him,
 even so to eat or be clothed as another (in whom it is lawful,)
-for that that other may as much mortified,
+for that that other may be as much mortified,
 and have denied himself as much in coming down to that, which this aspires to,
 as he in willing to be like him aspires beyond what
 he either is able or hath accustomed to do.
@@ -426,7 +426,7 @@ As by the favor of Princes procured by flattering, and often by worse means,
 yea the most frequent, and accounted among men most honorable, is fighting,
 or some great martial exploit, which can add nothing to a Christian`'s worth: since,
 sure it is, it were desirable there were no fightings among Christians at all,
-and insofar as there are, it show they are not right Christians.
+and insofar as there are, it shows they are not right Christians.
 And James tells us that all fighting proceeds from the lusts,
 so that it were fitter for Christians by the sword
 of God`'s Spirit to fight against their lusts,
@@ -475,7 +475,7 @@ But Sulpicius Severus was heretofore sharply reproved by Paulinus Bishop of Nola
 because in his epistle he had subscribed himself his '`servant,`' saying,
 '`Beware thou subscribe not thyself his servant, who is thy brother,
 for flattery is sinful, not a testimony of humility to give those honors
-to men which are only due to the One Lord, Master and God.`'"`]
+to men which are only due to the One Lord, Master and God.`'`"]
 
 But they usually object, to defend themselves, that Luke saith,
 "`Most Excellent Theophilus,`" and Paul, "`Most Noble Festus.`"
@@ -1136,7 +1136,7 @@ it is clear they have departed from the faith of the church
 of the first three ages in the point of swearing.
 Moreover,
 because not only Papists but also Lutherans and Calvinists and some others
-do restrict the words of Christ and James 1 think it needful to make manifest
+do restrict the words of Christ and James I think it needful to make manifest
 the vain foundation upon which their presumption in this matter is built.
 
 [.small-break]
@@ -1149,7 +1149,7 @@ they object that Christ only forbids these oaths that are made by creatures,
 and things created; and they prove it thence, because he numbers some of these things.
 
 Secondly, All rash and vain oaths in familiar discourses; because he saith,
-"`Let your communication be yea, yea, and nay, nay.
+"`Let your communication be yea, yea, and nay, nay.`"
 
 _Answ. 1+++.+++_ To which I answer, First, that the Law did forbid all oaths made by the creatures,
 as also all vain and rash oaths in our common discourses,
@@ -1203,14 +1203,14 @@ and therefore no doubt unlawful now to be practised.
 _Obj._
 Fourthly,
 they object that to swear by the Name of God is a moral precept of continual duration;
-because it is marked with his essential and moral worship (Duet. 6:13, and 10:20),
+because it is marked with his essential and moral worship (Deut. 6:13, and 10:20),
 "`Thou shalt fear the Lord thy God, and serve him alone: thou shalt cleave to him,
 and swear by his Name.`"
 
 _Answ._
 I answer, this proves not that it is a moral and eternal precept;
 for Moses adds that to all the precepts and ceremonies in several places:
-as Duet. 10:12-13, saying, "`And now, Israel,
+as Deut. 10:12-13, saying, "`And now, Israel,
 what doth the Lord thy God require of thee, but to fear the Lord thy God,
 to walk in all his ways, and to love him,
 and to serve the Lord thy God with all thy heart, and with all thy soul.
@@ -1489,7 +1489,7 @@ _Idem, in Matt. 5._ Chrysostom, _in Genes. homil. 15;
 Idem, homil+++.+++, in Act Apost. cap. 3._ Jerome, _Epistol+++.+++, lib._
 part 3, _Ep. 2. Idem, in Zach+++.+++, lib. 2, cap. 8. Idem,
 in Matt., lib. 1, cap. 5._ Augustine, _de serm. Dom. serm. 28._
-Cyril, _in Jer. 4._ Theodoretus, _in Duet. 6._ Isidore of Pelusium,
+Cyril, _in Jer. 4._ Theodoretus, _in Deut. 6._ Isidore of Pelusium,
 _Ep. lib. 1, Epist. 155._ Chromatius, _in Matt. 5._ John of Damascus, _lib. 3, cap. 16._
 Cassiodorus, _in Ps. 94._ Isidore of Seville, _cap. 31._
 Antiochus, _in Pandect. script. hom. 62._ Bede, _in Jac. 5._ Haymo,
@@ -1542,7 +1542,7 @@ and so to the commonwealth.
 '''
 
 // lint-disable invalid-characters "§"
-§XlII.
+§XIII.
 Sixthly, The last thing to be considered is _revenge_ and _war,_
 an evil as opposite and contrary to the Spirit and doctrine of Christ as Light to darkness.
 For as is manifest by what is said,
@@ -1668,7 +1668,7 @@ and consequently that war is no ways lawful to such as will be the disciples of 
 For
 
 First, Christ commands that we should "`love our enemies`";^
-footnote:[Matt. 5:43.]
+footnote:[Matt. 5:44.]
 but war, on the contrary, teacheth us to hate and destroy them.
 
 Secondly the apostle saith that "`we war not after the flesh,`"
@@ -1853,7 +1853,7 @@ which they bear in their consciences.`" And this was
 done about an hundred and sixty years after Christ.
 To this add those words, which in Justin Martyr the Christians answer,
 // lint-disable invalid-characters
-πολεμοῦμεν τοῖϛ ἐχροῖϛ, that is, "`We fight not with our enemies`";
+οὐ πολεμοῦμεν τοῖς ἐχθροῖς, that is, "`We fight not with our enemies`";
 and moreover the answer of Martin to Julian the Apostate, related by Sulpicius Severus:
 "`I am a soldier of Christ,
 therefore I cannot fight,`" which was three hundred years after Christ.
