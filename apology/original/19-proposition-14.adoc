@@ -279,7 +279,7 @@ if they had offered to pull them up.
 
 // lint-disable invalid-characters "§"
 §III.
-_Obj._ But they object against this liberty of conscience, Duet. 13:5,
+_Obj._ But they object against this liberty of conscience, Deut. 13:5,
 where false prophets are appointed to be put to death,
 and accordingly they give example thereof.
 
@@ -302,7 +302,7 @@ is binding upon us, except there be a particular repeal,
 then would it follow that because it was lawful for the Jews, if any man killed one,
 for the nearest kindred presently to kill the murderer, without any order of law,
 it were lawful for us to do so also.
-And doth not this command of Duet. 13:9, openly order him,
+And doth not this command of Deut. 13:9, openly order him,
 who is enticed by another to forsake the Lord, though it were his brother, his son,
 his daughter, or his wife, presently to kill him, or her?
 "`Thou shalt surely kill him, thy hand shall be first upon him,
@@ -616,7 +616,7 @@ footnote:[Ambrose, _epist. 32. tom. 3._]
 
 And the same Ambrose saith, that "`going into France,
 he would not communicate with those bishops,
-that required that heretics should be put to death.^
+that required that heretics should be put to death.`"^
 footnote:[Ambrose, _epist. 27._]
 
 The Emperor Marcian, who assembled the Council of Chalcedon, protests,

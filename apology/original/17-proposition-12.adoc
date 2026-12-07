@@ -15,8 +15,8 @@ of which the baptism of John was a figure which was
 commanded for a time and not to continue forever;
 as to the baptism of infants it is a mere human tradition for which neither
 precept nor practice is to be found in all the Scripture.^
-footnote:[Eph. 4:1,5 Pet.
-3:21, Rom. 6:4, Gal. 3:27, Col. 2:12, John 3:1,30 Cor.
+footnote:[Eph. 4:5; 1 Pet.
+3:21; Rom. 6:4; Gal. 3:27; Col. 2:12; John 3:30; 1 Cor.
 1:17.]
 
 // lint-disable invalid-characters "§"
@@ -857,7 +857,7 @@ but that lies not only in admitting water-baptism in this different form,
 by a bare expressing of these words: for as the text saith no such thing,
 neither do I see how it can be inferred from it.
 // lint-disable invalid-characters
-For the Greek is ἐιϛ τὸ ὂνμα, that is, "`into the name`";
+For the Greek is εἰς τὸ ὄνομα, that is, "`into the name`";
 now the name of the Lord is often taken in Scripture for something
 else than a bare sound of words or literal expression,
 even for his virtue and power, as may appear from Ps. 54:1, Song. 1:3,
